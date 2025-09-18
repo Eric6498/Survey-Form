@@ -1,0 +1,167 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Survey Form</title>
+</head>
+
+<body>
+  <header>
+    <h1 id="title">Nintendo Survey Form</h1>
+    <p id="description">Please share your feedback on the Nintendo games you recently purchased.</p>
+  </header>
+
+  <main>
+    <form id="survey-form">
+
+      <fieldset>
+        <legend>Personal Information</legend>
+        <div>
+          <label id="name-label" for="name">Your Name: </label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Name Required"
+            required=""
+          />
+        </div>
+
+        <div>
+          <label id="email-label" for="email">Your Email: </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            size="20"
+            placeholder="Email Required"
+            required=""
+          />
+        </div>
+
+        <div>
+          <label id="number-label" for="number">Your Age: </label>
+          <input
+            type="number"
+            id="number"
+            name="age"
+            min="10"
+            max="100"
+            placeholder="Optional" />
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Have you recently purchased any Nintendo games?</legend>
+        <input type="radio" id="yes-option" value="yes" name="recently-purchased" />
+        <label for="yes-option">Yes</label>
+        <input type="radio" id="no-option" value="no" name="recently-purchased" />
+        <label for="no-option">No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>If "Yes" then please select which game you recently purchased. (select all that apply)</legend>
+
+        <input type="checkbox" id="mario-kart-world" name="mario-kart-world" value="mario-kart-world" />
+        <label for="mario-kart-world">Mario Kart World</label>
+
+        <input type="checkbox" id="donkey-kong-bananza" name="donkey-kong-bananza" value="donkey-kong-bananza" />
+        <label for="donkey-kong-bananza">Donkey Kong Bananza</label>
+
+        <input type="checkbox" id="drag-drive" name="drag-drive" value="drag-drive" />
+        <label for="drag-drive">Drag x Drive</label>
+
+        <input type="checkbox" id="super-mario-party-jamboree" name="super-mario-party-jamboree" value="super-mario-party-jamboree" />
+        <label for="super-mario-party-jamboree">Super Mario Party Jamboree</label>
+
+        <input type="checkbox" id="pokemon-legend-z-a" name="pokemon-legend-z-a" value="pokemon-legend-z-a" />
+        <label for="pokemon-legend-z-a">Pokemon Legend: Z-A</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ratings</legend>
+
+        <div class="rating-group">
+          <label for="rate-mario-kart-world">Are you satisfied with Mario Kart World?</label>
+          <select name="rate-mario-kart-world" id="dropdown">
+            <option disabled="" selected="" value="">Rating</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>      
+            <option value="did-not-purchase">Did Not Purchase</option>
+          </select>
+        </div>
+
+        <div class="rating-group">
+          <label for="rate-donkey-kong-bananza">Are you satisfied with Donkey Kong Bananza?</label>
+          <select name="rate-donkey-kong-bananza" id="rate-donkey-kong-bananza">
+            <option disabled="" selected="" value="">Rating</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>
+            <option value="did-not-purchase">Did Not Purchase</option>
+          </select>
+        </div>
+
+        <div class="rating-group">
+          <label for="rate-drag-drive">Are you satisfied with Drag x Drive?</label>
+          <select name="rate-drag-drive" id="rate-drag-drive">
+            <option disabled="" selected="" value="">Rating</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>            
+            <option value="did-not-purchase">Did Not Purchase</option>
+          </select>
+        </div>
+
+        <div class="rating-group">
+          <label for="rate-super-mario-party-jamboree">Are you satisfied with Super Mario Party Jamboree?</label>
+          <select name="rate-super-mario-party-jamboree" id="rate-super-mario-party-jamboree">
+            <option disabled="" selected="" value="">Rating</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>
+            <option value="did-not-purchase">Did Not Purchase</option>
+          </select>
+        </div>
+
+        <div class="rating-group">
+          <label for="rate-pokemon-legend-z-a">Are you satisfied with Pokemon Legend: Z-A?</label>
+          <select name="rate-pokemon-legend-z-a" id="rate-pokemon-legend-z-a">
+            <option disabled="" selected="" value="">Rating</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>
+            <option value="did-not-purchase">Did Not Purchase</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <label for="comments">Comments?</label>
+        <textarea cols="40" rows="7" name="comments" id="comments" placeholder="Tell us what you like about each game you purchased."></textarea>
+      </fieldset>
+
+      <button type="submit" id="submit">Submit</button>
+      
+    </form>
+  </main>
+</body>
+
+</html>
+
+** end of index.html **
+
